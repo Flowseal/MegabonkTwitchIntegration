@@ -1,3 +1,5 @@
+
+
 # Megabonk Twitch Integration
 
 A BepInEx plugin that brings your Twitch chat directly into Megabonk! Watch as your viewers become part of the game experience and more...
@@ -21,7 +23,7 @@ A BepInEx plugin that brings your Twitch chat directly into Megabonk! Watch as y
 1. Install [latest BepInEx](https://thunderstore.io/c/megabonk/p/BepInEx/BepInExPack_IL2CPP/) for Megabonk
 2. Download the latest release from mod page or [Releases](https://github.com/Flowseal/MegabonkTwitchIntegration/releases)
 3. Extract the plugin to `BepInEx/plugins` folder
-4. Launch Megabonk **and configure your Twitch channel and other settings in the config file (`BepInEx/config/TwitchIntegration.cfg`)**
+4. Launch Megabonk **and configure your Twitch channel (`TwitchChannel`) and other settings in the config file (`BepInEx/config/TwitchIntegration.cfg`)**
 
 ## Contributing
 Found a bug or have a feature request? Please create an issue on the GitHub repository.
